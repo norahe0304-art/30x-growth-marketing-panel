@@ -4,9 +4,13 @@
 # ============================================================
 # Usage: ./update_knowledge.sh [--channel NAME] [--max N]
 #
-# Downloads new transcripts from all 10 expert channels,
-# merges with existing transcripts, and flags channels
-# that have new content for re-distillation.
+# Downloads new transcripts from the 10 YouTube-based expert channels
+# below, merges with existing transcripts, and flags channels that have
+# new content for re-distillation.
+#
+# NOTE: Dan Koe and Lulu Cheng Meservey (added later) are not wired into
+# this registry yet — their KBs are maintained by hand. Add their channel
+# IDs here once you want them covered by the auto-updater.
 #
 # Requires: yt-dlp (brew install yt-dlp)
 # ============================================================

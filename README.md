@@ -1,6 +1,6 @@
 # 30x Growth Marketing Panel
 
-**11 world-class marketing experts distilled from 4,000+ YouTube videos into one Claude Code skill.**
+**12 world-class marketing experts distilled from 4,000+ YouTube videos into one Claude Code skill.**
 
 Ask any marketing question. Get answers from the right expert(s) — in their voice, using their actual frameworks.
 
@@ -50,6 +50,7 @@ Each expert has:
 | **Ryan Doser** | AI marketing tools, practical implementation |
 | **Growth Tribe** | Growth hacking, experimentation, AARRR |
 | **Dan Koe** | One-person business, writing, personal brand |
+| **Lulu Cheng Meservey** | PR/comms strategy, founder-led messaging, crisis comms |
 
 ## How It Works
 
