@@ -5,3 +5,34 @@ populate_*.sh
 populate_remaining.sh
 populate_resume.sh
 DESIGN.md
+.DS_Store
+
+# Local multi-runtime skill installs (created by `npx skills add` when run
+# inside this repo for testing). The canonical skill lives at repo root
+# (SKILL.md + expert_knowledge/) — these are per-agent install targets and
+# should never be committed here.
+.agents/
+skills/
+.claude/skills/
+.codebuddy/skills/
+.commandcode/skills/
+.continue/skills/
+.crush/skills/
+.factory/skills/
+.goose/skills/
+.junie/skills/
+.kilocode/skills/
+.kiro/skills/
+.kode/skills/
+.mcpjam/skills/
+.mux/skills/
+.neovate/skills/
+.openhands/skills/
+.pi/skills/
+.pochi/skills/
+.qoder/skills/
+.qwen/skills/
+.roo/skills/
+.trae/skills/
+.windsurf/skills/
+.zencoder/skills/
