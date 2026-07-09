@@ -12,6 +12,10 @@ npx skills add norahe0304-art/30x-growth-marketing-panel
 
 Works with Claude Code, Cursor, Codex, and 45+ AI coding agents.
 
+## Prerequisites
+
+The NotebookLM notebook IDs listed in `SKILL.md` point to the author's own private notebooks. They are not shared and other users cannot query them. For everyone else, the bundled `expert_knowledge/*.md` files are the primary knowledge source out of the box, no setup required. If you want the deep NotebookLM retrieval layer for yourself, follow `distill_anyone.md` to build your own notebooks and swap in your own notebook IDs.
+
 ## Distill Anyone
 
 Want to distill your own expert? Copy the prompt from [`distill_anyone.md`](distill_anyone.md) into Claude Code. Change 3 variables. Full pipeline runs automatically.
@@ -23,7 +27,7 @@ User question → Semantic routing → Match expert(s)
 
 Layer 1 — Brain (NotebookLM)
   notebooklm ask → retrieves what the expert actually said
-  4,000+ YouTube videos indexed, zero information loss
+  4,000+ YouTube videos indexed, high fidelity retrieval (author's private notebooks; see Prerequisites)
 
 Layer 2 — Soul (Persona Protocol)
   Read expert_kb.md → loads personality, frameworks, anti-patterns
